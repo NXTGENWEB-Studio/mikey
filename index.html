@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090512">
+    <title>MIKEY | Web Designer</title>
+    <meta name="description" content="MIKEY - Creative Web Designer and Frontend Developer.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div class="grid-bg"></div>
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">MIKEY<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <a href="#contact" class="nav-button">Let's Talk ↗</a>
+
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero section-container" id="home">
+
+    <div class="hero-content reveal">
+
+        <div class="availability">
+            <span class="pulse-dot"></span>
+            AVAILABLE FOR CREATIVE PROJECTS
+        </div>
+
+        <p class="hero-intro">HELLO, I'M</p>
+
+        <h1>MIKEY<span>.</span></h1>
+
+        <h2>Creative <span>Web Designer</span></h2>
+
+        <p class="hero-description">
+            I design modern, creative and interactive digital
+            experiences that make brands stand out.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">
+                Explore My Work ↗
+            </a>
+
+            <a href="#contact" class="secondary-btn">
+                Contact Me
+            </a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://instagram.com/" target="_blank"
+               rel="noopener noreferrer">Instagram ↗</a>
+
+            <a href="https://github.com/" target="_blank"
+               rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+
+    </div>
+
+    <!-- NEW 3D AVATAR -->
+    <div class="hero-visual reveal">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="floating-label label-top">
+            ✦ CREATIVE DESIGN
+        </div>
+
+        <div class="avatar-scene">
+
+            <div class="avatar-card" id="avatarCard">
+
+                <div class="avatar-glow"></div>
+
+                <img
+                    class="avatar-image"
+                    src="avatar.png"
+                    alt="MIKEY 3D Avatar"
+                >
+
+                <div class="avatar-name">MIKEY</div>
+                <div class="avatar-role">WEB DESIGNER</div>
+
+            </div>
+
+        </div>
+
+        <div class="floating-label label-bottom">
+            3D DESIGNER ✦
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section-container section" id="about">
+
+    <div class="section-heading reveal">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-card reveal">
+
+        <div class="about-symbol">✦</div>
+
+        <div>
+            <h3>I'm MIKEY, a Creative Web Designer.</h3>
+
+            <p>
+                I love creating beautiful websites with modern
+                layouts, smooth animations and unique visual
+                experiences. My goal is to turn creative ideas
+                into stunning digital experiences.
+            </p>
+
+            <div class="about-tags">
+                <span>Creative Thinking</span>
+                <span>Modern Design</span>
+                <span>Responsive Websites</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="section-container section" id="skills">
+
+    <div class="section-heading reveal">
+        <p>WHAT I WORK WITH</p>
+        <h2>My <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML5</h3>
+            <p>Modern website structure</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS3</h3>
+            <p>Creative visual design</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Interactive experiences</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">💎</div>
+            <h3>UI / UX</h3>
+            <p>User-focused design</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="section-container section" id="projects">
+
+    <div class="section-heading reveal">
+        <p>MY CREATIVE WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card reveal">
+            <div class="project-preview preview-one">
+                <div class="preview-content">
+                    <span>01 / DESIGN</span>
+                    <h3>Creative<br>Portfolio</h3>
+                    <div class="preview-circle">✦</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>Personal Portfolio</h3>
+                <p>Modern portfolio website concept.</p>
+                <span>HTML · CSS · JS</span>
+            </div>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-preview preview-two">
+                <div class="preview-content">
+                    <span>02 / E-COMMERCE</span>
+                    <h3>Digital<br>Store</h3>
+                    <div class="preview-circle">✧</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>E-Commerce Design</h3>
+                <p>Elegant online shopping interface.</p>
+                <span>HTML · CSS · JS</span>
+            </div>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-preview preview-three">
+                <div class="preview-content">
+                    <span>03 / LANDING PAGE</span>
+                    <h3>Future<br>Studio</h3>
+                    <div class="preview-circle">✺</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>Creative Landing Page</h3>
+                <p>Futuristic brand website concept.</p>
+                <span>HTML · CSS · JS</span>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section-container section" id="contact">
+
+    <div class="section-heading reveal">
+        <p>LET'S CONNECT</p>
+        <h2>Let's Create <span>Something Amazing</span></h2>
+    </div>
+
+    <div class="contact-card reveal">
+
+        <h3>Have a creative idea?</h3>
+        <p>Send me a message and let's make it happen.</p>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Tell me about your project..."
+                      required></textarea>
+
+            <button type="submit" class="primary-btn">
+                Send Message ↗
+            </button>
+
+        </form>
+
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+    <a href="#home" class="logo">MIKEY<span>.</span></a>
+
+    <p>Designed with creativity & passion.</p>
+
+    <p>© <span id="year"></span> MIKEY. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
